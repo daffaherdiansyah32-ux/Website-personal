@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transaksi - Aplikasi Simpan Pinjam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Logo" class="logo">
+    <h1>Aplikasi Simpan Pinjam</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="transaksi.html" class="active">Transaksi</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Form Transaksi</h2>
+    <form class="form-transaksi">
+      <label>Nama Anggota:</label>
+      <input type="text" placeholder="Masukkan nama anggota" required>
+
+      <label>Jenis Transaksi:</label>
+      <select required>
+        <option value="">-- Pilih Jenis --</option>
+        <option value="simpanan">Simpanan</option>
+        <option value="pinjaman">Pinjaman</option>
+      </select>
+
+      <label>Jumlah (Rp):</label>
+      <input type="number" placeholder="Masukkan jumlah" required>
+
+      <button type="submit">Simpan</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aplikasi Simpan Pinjam</p>
+  </footer>
+</body>
+</html>
